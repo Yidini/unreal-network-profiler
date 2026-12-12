@@ -1,0 +1,7 @@
+EVENTS,FrameTime,Replication/OutRate,Replication/OutPacketsPerFrame
+,20,10000,1
+,20,10000,1
+,20,10000,1
+,20,10000,1
+EVENTS,FrameTime,Replication/OutRate,Replication/OutPacketsPerFrame
+[HasHeaderRowAtEnd],1,[EventTimestamps],0
